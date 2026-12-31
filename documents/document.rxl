@@ -20,5 +20,5 @@
 
 </abstract><status><stage>draft</stage></status><copyright><from>2024</from><owner><organization>
 <name>International Telecommunication Union</name>
-<abbreviation>ITU</abbreviation></organization></owner></copyright><keyword>Data</keyword><keyword>schemas</keyword><keyword>security</keyword><ext><doctype>recommendation</doctype><flavor>itu</flavor><structuredidentifier><bureau>T</bureau><docnumber>SG17-TD990</docnumber></structuredidentifier><ip-notice-received>false</ip-notice-received><studyperiod><start>2022</start><end>2024</end></studyperiod><intended-type>R</intended-type><source>editor</source>
+<abbreviation>ITU</abbreviation></organization></owner></copyright><keyword><vocab>Data</vocab></keyword><keyword><vocab>schemas</vocab></keyword><keyword><vocab>security</vocab></keyword><ext><doctype>recommendation</doctype><flavor>itu</flavor><structuredidentifier><bureau>T</bureau><docnumber>SG17-TD990</docnumber></structuredidentifier><ip-notice-received>false</ip-notice-received><studyperiod><start>2022</start><end>2024</end></studyperiod><intended-type>R</intended-type><source>editor</source>
 </ext></bibdata>
